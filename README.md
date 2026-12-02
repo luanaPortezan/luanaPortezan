@@ -1,4 +1,4 @@
-<h1 align="center">Luana Leite Portezan</h1>
+<h1 align="center">Luana Portezan</h1>
 <h3 align="center">Quality Assurance</h3>
 
 - 🖥️ I'm work as Junior Test Analyst
